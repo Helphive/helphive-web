@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Alert, Box, Button, CircularProgress, Link, Typography } from '@mui/material';
 import { color, radius } from '@/theme/tokens';
 import { SuccessIcon } from '@/components/ui/icons';
@@ -11,7 +11,12 @@ export function AuthHeading({ title, subtitle }: { title: string; subtitle?: str
                 {title}
             </Typography>
             {subtitle && (
-                <Typography color="text.secondary" sx={{ mt: 1 }}>
+                <Typography
+                    sx={{
+                        color: 'text.secondary',
+                        mt: 1,
+                    }}
+                >
                     {subtitle}
                 </Typography>
             )}
@@ -66,7 +71,12 @@ export function AuthLinkLine({
     linkText: string;
 }) {
     return (
-        <Typography variant="body2" color="text.secondary">
+        <Typography
+            variant="body2"
+            sx={{
+                color: 'text.secondary',
+            }}
+        >
             {text}{' '}
             <Link component={RouterLink} to={to} sx={{ color: color.coral700 }}>
                 {linkText}
@@ -105,7 +115,13 @@ export function AuthSuccess({
             <Typography variant="h3" component="h1">
                 {title}
             </Typography>
-            <Typography color="text.secondary" sx={{ mt: 1, mb: 3 }}>
+            <Typography
+                sx={{
+                    color: 'text.secondary',
+                    mt: 1,
+                    mb: 3,
+                }}
+            >
                 {children}
             </Typography>
             <Box sx={{ display: 'grid', gap: 1.5 }}>{actions}</Box>

@@ -58,8 +58,12 @@ export default function Faq() {
                             </Typography>
                             <Typography
                                 component="dd"
-                                color="text.secondary"
-                                sx={{ m: 0, mt: 1, maxWidth: '62ch' }}
+                                sx={{
+                                    color: 'text.secondary',
+                                    m: 0,
+                                    mt: 1,
+                                    maxWidth: '62ch',
+                                }}
                             >
                                 {item.a}
                             </Typography>

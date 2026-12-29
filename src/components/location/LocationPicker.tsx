@@ -343,7 +343,6 @@ export default function LocationPicker({
                                 ? search.error
                                 : `No places match “${search.input.trim()}”. Check the spelling, try the venue's name or postcode, or choose the spot on the map.`
                         }
-                        PaperComponent={SuggestionPaper}
                         renderOption={(props, o) => {
                             const { key, ...rest } = props as typeof props & { key: string };
                             const Icon = KIND_ICON[o.kind] ?? LocationIcon;
@@ -391,39 +390,50 @@ export default function LocationPicker({
                                 helperText={
                                     searchError ?? search.error ?? (!value ? error : undefined)
                                 }
-                                InputProps={{
-                                    ...params.InputProps,
-                                    startAdornment: (
-                                        <LocationIcon sx={{ color: color.ink500, ml: 0.5 }} />
-                                    ),
-                                    endAdornment: (
-                                        <>
-                                            {(searching || picking) && (
-                                                <Box
-                                                    sx={{
-                                                        position: 'absolute',
-                                                        right: 44,
-                                                        top: '50%',
-                                                        mt: '-9px',
-                                                        display: 'flex',
-                                                        alignItems: 'center',
-                                                        gap: 1,
-                                                        color: color.ink500,
-                                                        fontSize: font.size.sm,
-                                                        fontWeight: 600,
-                                                        pointerEvents: 'none',
-                                                    }}
-                                                >
-                                                    <CircularProgress size={16} color="inherit" />
-                                                    <span>{picking ? 'Opening' : 'Searching'}</span>
-                                                </Box>
-                                            )}
-                                            {params.InputProps.endAdornment}
-                                        </>
-                                    ),
+                                slotProps={{
+                                    ...params.slotProps,
+                                    input: {
+                                        ...params.slotProps.input,
+                                        startAdornment: (
+                                            <LocationIcon sx={{ color: color.ink500, ml: 0.5 }} />
+                                        ),
+                                        endAdornment: (
+                                            <>
+                                                {(searching || picking) && (
+                                                    <Box
+                                                        sx={{
+                                                            position: 'absolute',
+                                                            right: 44,
+                                                            top: '50%',
+                                                            mt: '-9px',
+                                                            display: 'flex',
+                                                            alignItems: 'center',
+                                                            gap: 1,
+                                                            color: color.ink500,
+                                                            fontSize: font.size.sm,
+                                                            fontWeight: 600,
+                                                            pointerEvents: 'none',
+                                                        }}
+                                                    >
+                                                        <CircularProgress
+                                                            size={16}
+                                                            color="inherit"
+                                                        />
+                                                        <span>
+                                                            {picking ? 'Opening' : 'Searching'}
+                                                        </span>
+                                                    </Box>
+                                                )}
+                                                {params.slotProps.input.endAdornment}
+                                            </>
+                                        ),
+                                    },
                                 }}
                             />
                         )}
+                        slots={{
+                            paper: SuggestionPaper,
+                        }}
                     />
                     <Box
                         role="status"
@@ -524,13 +534,15 @@ export default function LocationPicker({
                                                 customText: text === google ? null : text,
                                             });
                                         }}
-                                        inputProps={{
-                                            maxLength: 400,
-                                            'aria-labelledby': 'picker-shown-label',
-                                        }}
                                         placeholder="Type the full address"
                                         helperText="Changing the text does not move the pin."
                                         sx={{ mt: 0.75 }}
+                                        slotProps={{
+                                            htmlInput: {
+                                                maxLength: 400,
+                                                'aria-labelledby': 'picker-shown-label',
+                                            },
+                                        }}
                                     />
                                 ) : pinBusy && !custom ? (
                                     <Skeleton width="80%" sx={{ fontSize: font.size.md }} />
@@ -632,7 +644,9 @@ export default function LocationPicker({
                             placeholder="For example: staff entrance on Savoy Court, 2nd floor"
                             value={value.details}
                             onChange={(e) => onChange({ ...value, details: e.target.value })}
-                            inputProps={{ maxLength: 90 }}
+                            slotProps={{
+                                htmlInput: { maxLength: 90 },
+                            }}
                         />
                     </Box>
                 </Box>

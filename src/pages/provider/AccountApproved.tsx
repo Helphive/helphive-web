@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Alert, Button, CircularProgress } from '@mui/material';
 import { useMarkApprovalScreenSeenMutation } from '@/features/provider/providerApi';
 import { useAppDispatch } from '@/store/hooks';

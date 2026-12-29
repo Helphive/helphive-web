@@ -2,7 +2,7 @@
 // is a card that shows the booking as it is now (from the pair's bookings, loaded once and shared through context, never
 // one request per card) plus what happened at this point in the conversation. Rules: ./bookingEvents.ts.
 import { memo, useContext } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import dayjs from 'dayjs';
 import { Box, Skeleton } from '@mui/material';
 import type { Booking } from '@/types';

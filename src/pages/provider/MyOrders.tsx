@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Button, CircularProgress, Tab, Tabs } from '@mui/material';
 import { useGetMyOrdersQuery } from '@/features/provider/providerApi';
 import { EmptyState, ErrorState, ListSkeleton, PageHeader, Panel } from '@/components/ui';

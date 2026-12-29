@@ -119,8 +119,10 @@ export default function NotificationsPage({ area }: { area: UserArea }) {
                                 id={`group-${group.label}`}
                                 variant="subtitle2"
                                 component="h2"
-                                color="text.secondary"
-                                sx={{ mb: 1 }}
+                                sx={{
+                                    color: 'text.secondary',
+                                    mb: 1,
+                                }}
                             >
                                 {group.label}
                             </Typography>

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Link, Typography } from '@mui/material';
 import { demoLoginPath } from '@/features/auth/demoAccounts';
 import { color, font, hairline, inDark, radius } from '@/theme/tokens';

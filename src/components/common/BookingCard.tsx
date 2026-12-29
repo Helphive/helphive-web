@@ -1,7 +1,7 @@
 import { memo } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Skeleton, Stack, Typography } from '@mui/material';
-import Grid from '@mui/material/Grid2';
+import Grid from '@mui/material/Grid';
 import dayjs from 'dayjs';
 import type { Booking } from '@/types';
 import { PLATFORM_FEE_RATE, formatMoney, getDisplayStatus, pluralHours } from '@/utils/format';

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Avatar, Box, Button, Link, Stack, Typography } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import dayjs from 'dayjs';
 import type { Booking, DisplayStatus, User } from '@/types';
 import { formatDateTime, formatMoney, getDisplayStatus, formatDay } from '@/utils/format';
@@ -96,7 +96,12 @@ function CounterpartPanel({ title, person, emptyText }: CounterpartProps) {
                     >
                         <PersonIcon />
                     </Avatar>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                        variant="body2"
+                        sx={{
+                            color: 'text.secondary',
+                        }}
+                    >
                         {emptyText ?? 'Not available'}
                     </Typography>
                 </Stack>
@@ -161,11 +166,21 @@ export default function BookingDetailView({
                                 </Typography>
                                 <BookingStatusPill status={status} />
                             </Stack>
-                            <Typography variant="body2" color="text.secondary">
+                            <Typography
+                                variant="body2"
+                                sx={{
+                                    color: 'text.secondary',
+                                }}
+                            >
                                 {HERO_TEXT[status]}
                             </Typography>
                             {status === 'cancelled' && booking.cancellationReason && (
-                                <Typography variant="body2" color="text.secondary">
+                                <Typography
+                                    variant="body2"
+                                    sx={{
+                                        color: 'text.secondary',
+                                    }}
+                                >
                                     Reason: {booking.cancellationReason}
                                 </Typography>
                             )}

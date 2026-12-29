@@ -1,5 +1,5 @@
 import { useRef, useState, type MouseEvent } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Divider, IconButton, Menu, MenuItem } from '@mui/material';
 import { Logo } from '@/components/ui';
 import { color, font, layout } from '@/theme/tokens';
@@ -131,13 +131,15 @@ export default function LandingHeader() {
                 anchorEl={anchor}
                 open={open}
                 onClose={close}
-                TransitionProps={{
-                    onExited: () => {
-                        if (pending.current) scrollToSection(pending.current);
-                        pending.current = null;
+                slotProps={{
+                    paper: { sx: { minWidth: 220, mt: 1 } },
+                    transition: {
+                        onExited: () => {
+                            if (pending.current) scrollToSection(pending.current);
+                            pending.current = null;
+                        },
                     },
                 }}
-                slotProps={{ paper: { sx: { minWidth: 220, mt: 1 } } }}
                 anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
                 transformOrigin={{ vertical: 'top', horizontal: 'right' }}
             >

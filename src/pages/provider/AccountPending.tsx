@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Button, CircularProgress } from '@mui/material';
 import dayjs from 'dayjs';
 import { useGetAccountApprovalScreenQuery } from '@/features/provider/providerApi';

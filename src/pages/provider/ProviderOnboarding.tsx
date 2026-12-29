@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Alert, Box, Button, CircularProgress, Stack, TextField } from '@mui/material';
 import { useForm } from 'react-hook-form';
 import { useRequestProviderAccountMutation } from '@/features/provider/providerApi';

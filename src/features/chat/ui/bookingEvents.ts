@@ -63,9 +63,7 @@ export type Claim = { type: 'event'; event: BookingEvent; bookingId: string } | 
 export const claimOf = (m: EventMessage): Claim | null => {
     if (m.kind !== 'text') return null;
     const h = m.helphive as
-        | { v?: unknown; kind?: unknown; event?: unknown; bookingId?: unknown }
-        | undefined
-        | null;
+        { v?: unknown; kind?: unknown; event?: unknown; bookingId?: unknown } | undefined | null;
     if (h === undefined || h === null) {
         return m.text === LEGACY_ACCEPTED_TEXT ? { type: 'legacy' } : null;
     }

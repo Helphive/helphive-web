@@ -61,8 +61,11 @@ export default function NotificationsPanel() {
                     </StatusPill>
                     <Typography
                         variant="body2"
-                        color="text.secondary"
-                        sx={{ mt: 1, maxWidth: 560 }}
+                        sx={{
+                            color: 'text.secondary',
+                            mt: 1,
+                            maxWidth: 560,
+                        }}
                     >
                         {copy.text}
                     </Typography>

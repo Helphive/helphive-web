@@ -60,7 +60,11 @@ export default function AndroidInstallDialog({
         >
             <DialogTitle id="install-title">Install HelpHive for Android</DialogTitle>
             <DialogContent>
-                <Typography color="text.secondary">
+                <Typography
+                    sx={{
+                        color: 'text.secondary',
+                    }}
+                >
                     Download the release APK from GitHub, then install it on your Android device.
                 </Typography>
                 <List sx={{ mt: 1 }}>

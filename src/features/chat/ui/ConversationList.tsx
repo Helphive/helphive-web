@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Avatar, Badge, Box, Typography } from '@mui/material';
 import type { Booking } from '@/types';
 import { getInitials } from '@/utils/profileImage';
@@ -37,7 +37,9 @@ export function PersonAvatar({
             src={src}
             alt=""
             sx={{ width: size, height: size }}
-            imgProps={{ referrerPolicy: 'no-referrer' }}
+            slotProps={{
+                img: { referrerPolicy: 'no-referrer' },
+            }}
         >
             {getInitials(first, rest.join(' '))}
         </Avatar>

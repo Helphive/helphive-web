@@ -1,6 +1,6 @@
 // "Message" action on booking and order details. Uses the server's answer for the booking (contract section 4)
 // and links to the conversation; it does not load the chat library.
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Skeleton } from '@mui/material';
 import { color, font } from '@/theme/tokens';
 import { ChatIcon } from '@/components/ui/icons';

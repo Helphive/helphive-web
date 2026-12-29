@@ -73,7 +73,13 @@ export default function DemoAccounts({
             <Typography id={titleId} variant="subtitle2" component="h2">
                 {context === 'login' ? 'Try a demo account' : 'Not ready to sign up?'}
             </Typography>
-            <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+            <Typography
+                variant="body2"
+                sx={{
+                    color: 'text.secondary',
+                    mt: 0.5,
+                }}
+            >
                 {context === 'login'
                     ? "Shared logins for looking around. Don't enter real details."
                     : "Look around with a shared demo account first. Don't enter real details."}

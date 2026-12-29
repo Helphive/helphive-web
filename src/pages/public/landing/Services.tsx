@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Link, Typography } from '@mui/material';
 import { ServiceIcon } from '@/components/ui';
 import { SERVICES } from '@/types';
@@ -96,7 +96,12 @@ export default function Services() {
                                 >
                                     {service.name}
                                 </Typography>
-                                <Typography color="text.secondary" sx={{ mt: 0.5 }}>
+                                <Typography
+                                    sx={{
+                                        color: 'text.secondary',
+                                        mt: 0.5,
+                                    }}
+                                >
                                     {service.description}
                                 </Typography>
                             </Box>

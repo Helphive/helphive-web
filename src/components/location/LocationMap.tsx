@@ -85,7 +85,12 @@ export default function LocationMap({
                     textAlign: 'center',
                 }}
             >
-                <Typography variant="body2" color="text.secondary">
+                <Typography
+                    variant="body2"
+                    sx={{
+                        color: 'text.secondary',
+                    }}
+                >
                     The map could not load. Search for the address, or use your current location.
                 </Typography>
             </Box>

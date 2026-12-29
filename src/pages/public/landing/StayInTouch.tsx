@@ -88,8 +88,8 @@ function Notes({ notes, start, align }: { notes: Note[]; start: number; align: '
                             {note.title}
                         </Typography>
                         <Typography
-                            color="text.secondary"
                             sx={{
+                                color: 'text.secondary',
                                 mt: 0.5,
                                 maxWidth: '30ch',
                                 ml: { md: align === 'right' ? 'auto' : 0 },

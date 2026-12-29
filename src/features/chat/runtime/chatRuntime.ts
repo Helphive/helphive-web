@@ -106,13 +106,7 @@ export function toChatMessage(m: CometChat.BaseMessage, me: string): ChatMessage
 /* ---------- Runtime state ---------- */
 
 export type ChatStatus =
-    | 'idle'
-    | 'connecting'
-    | 'ready'
-    | 'unavailable'
-    | 'refused'
-    | 'error'
-    | 'switched';
+    'idle' | 'connecting' | 'ready' | 'unavailable' | 'refused' | 'error' | 'switched';
 
 export interface Presence {
     online: boolean;

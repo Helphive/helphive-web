@@ -1,5 +1,5 @@
 import { Box, type SxProps, type Theme } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { color, font } from '@/theme/tokens';
 
 interface LogoProps {
@@ -18,9 +18,13 @@ export function LogoMark({ size = 28 }: { size?: number }) {
             component="img"
             src="/logo-mark.png"
             alt=""
-            width={size}
-            height={size}
-            sx={{ display: 'block', flex: 'none', objectFit: 'contain' }}
+            sx={{
+                width: size,
+                height: size,
+                display: 'block',
+                flex: 'none',
+                objectFit: 'contain',
+            }}
         />
     );
 }

@@ -118,7 +118,7 @@ store.subscribe(() => {
 if (typeof window !== 'undefined') {
     window.addEventListener('storage', (event) => {
         if (event.key !== 'helphive-auth' && event.key !== null) return;
-        let storedUid: string | null = null;
+        let storedUid: string | null;
         try {
             const raw = localStorage.getItem('helphive-auth');
             storedUid = raw

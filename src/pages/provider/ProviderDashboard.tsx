@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Skeleton } from '@mui/material';
 import dayjs from 'dayjs';
 import { useAppSelector } from '@/store/hooks';

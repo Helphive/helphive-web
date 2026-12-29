@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { Link as RouterLink, useNavigate, useParams } from 'react-router-dom';
+import { Link as RouterLink, useNavigate, useParams } from 'react-router';
 import { Box, Button, Skeleton, useMediaQuery, useTheme } from '@mui/material';
 import { EmptyState, ErrorState, PageHeader, Panel } from '@/components/ui';
 import { ConversationsIcon } from '@/components/ui/icons';

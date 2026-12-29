@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Link, Stack } from '@mui/material';
 import dayjs from 'dayjs';
 import type { Booking, DisplayStatus } from '@/types';

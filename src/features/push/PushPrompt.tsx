@@ -76,7 +76,13 @@ export default function PushPrompt({ anchorEl }: { anchorEl: HTMLElement | null 
                 <Typography variant="subtitle2" component="h2">
                     Get alerts from HelpHive
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+                <Typography
+                    variant="body2"
+                    sx={{
+                        color: 'text.secondary',
+                        mt: 0.5,
+                    }}
+                >
                     Hear about bookings, payments and new messages, even when this tab is closed.
                 </Typography>
                 <Stack direction="row" spacing={1} sx={{ mt: 1.5, justifyContent: 'flex-end' }}>

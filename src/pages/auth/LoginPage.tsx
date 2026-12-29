@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useSearchParams, Link as RouterLink } from 'react-router-dom';
+import { useSearchParams, Link as RouterLink } from 'react-router';
 import { Box, Link, Stack, TextField } from '@mui/material';
 import { useForm } from 'react-hook-form';
 import { PasswordField } from '@/components/ui';
