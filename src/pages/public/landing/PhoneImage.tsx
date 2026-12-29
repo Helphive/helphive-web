@@ -67,8 +67,6 @@ export default function PhoneImage({
                 component="img"
                 src={src}
                 alt={decorative ? '' : alt}
-                width={608}
-                height={1249}
                 loading={eager ? 'eager' : 'lazy'}
                 decoding="async"
                 sx={{

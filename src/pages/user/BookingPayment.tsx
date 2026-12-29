@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link as RouterLink, useNavigate } from 'react-router-dom';
+import { Link as RouterLink, useNavigate } from 'react-router';
 import { Alert, Box, Button, CircularProgress, Stack, Typography } from '@mui/material';
 import { loadStripe, type Appearance } from '@stripe/stripe-js';
 import { Elements, PaymentElement, useStripe, useElements } from '@stripe/react-stripe-js';
@@ -128,7 +128,8 @@ function CheckoutForm({ total, onSuccess }: { total: number; onSuccess: () => vo
                     {error}
                 </Alert>
             )}
-            <PaymentElement />
+            {/* Stripe.js now defaults to an accordion; the appearance rules above style tabs. */}
+            <PaymentElement options={{ layout: 'tabs' }} />
             <Button
                 type="submit"
                 variant="contained"
@@ -201,7 +202,12 @@ export default function BookingPayment() {
                         <Typography variant="h5" component="p" role="status">
                             Your booking is confirmed
                         </Typography>
-                        <Typography color="text.secondary" sx={{ maxWidth: '46ch' }}>
+                        <Typography
+                            sx={{
+                                color: 'text.secondary',
+                                maxWidth: '46ch',
+                            }}
+                        >
                             We charged <Money amount={paid.total} />
                             {paid.serviceName ? ` for your ${paid.serviceName} booking` : ''}. It
                             stays scheduled until a provider accepts it.

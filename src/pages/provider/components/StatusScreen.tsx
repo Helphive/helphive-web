@@ -118,7 +118,12 @@ export default function StatusScreen({
                     {actions}
                 </Stack>
                 {support && (
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                        variant="body2"
+                        sx={{
+                            color: 'text.secondary',
+                        }}
+                    >
                         Questions? Email{' '}
                         <Link href={`mailto:${SUPPORT_EMAIL}`} underline="always">
                             {SUPPORT_EMAIL}

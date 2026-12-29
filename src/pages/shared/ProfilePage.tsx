@@ -403,7 +403,13 @@ export default function ProfilePage({ area }: { area: 'user' | 'provider' }) {
                         </DataList>
                     </Panel>
                     <Panel title="Appearance" titleComponent="h2">
-                        <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
+                        <Typography
+                            variant="body2"
+                            sx={{
+                                color: 'text.secondary',
+                                mb: 1.5,
+                            }}
+                        >
                             System follows your device's light or dark setting. Saved on this
                             device.
                         </Typography>

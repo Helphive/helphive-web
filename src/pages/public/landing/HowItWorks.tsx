@@ -121,7 +121,13 @@ function StepRail() {
                     <Typography variant="h5" component="h3" sx={{ lineHeight: `${NODE}px` }}>
                         {step.title}
                     </Typography>
-                    <Typography color="text.secondary" sx={{ mt: 0.75, maxWidth: '30ch' }}>
+                    <Typography
+                        sx={{
+                            color: 'text.secondary',
+                            mt: 0.75,
+                            maxWidth: '30ch',
+                        }}
+                    >
                         {step.description}
                     </Typography>
                 </Box>
@@ -162,7 +168,12 @@ export default function HowItWorks() {
                     <Typography variant="h5" component="h3">
                         The whole shift, at a glance
                     </Typography>
-                    <Typography color="text.secondary" sx={{ mt: 0.75 }}>
+                    <Typography
+                        sx={{
+                            color: 'text.secondary',
+                            mt: 0.75,
+                        }}
+                    >
                         Bookings show their hours on a ruler, from the booking form to a
                         provider&apos;s day.
                     </Typography>

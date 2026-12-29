@@ -1,5 +1,5 @@
 import { Box, Button, Stack, Typography } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { useAppSelector } from '@/store/hooks';
 import { selectIsAuthenticated } from '@/features/auth/authSlice';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
@@ -19,7 +19,13 @@ export default function NotFoundPage({ standalone = false }: { standalone?: bool
             <Typography variant="h2" component="h1" sx={{ mt: 1 }}>
                 This page does not exist.
             </Typography>
-            <Typography color="text.secondary" sx={{ mt: 1.5, maxWidth: '44ch' }}>
+            <Typography
+                sx={{
+                    color: 'text.secondary',
+                    mt: 1.5,
+                    maxWidth: '44ch',
+                }}
+            >
                 The link may be out of date, or the page has moved. Nothing is booked here.
             </Typography>
             <ShiftRuler blocks={[]} from={6} to={22} sx={{ mt: 4 }} aria-label="An empty day" />

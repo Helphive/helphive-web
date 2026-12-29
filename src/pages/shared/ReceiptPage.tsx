@@ -1,5 +1,5 @@
 import { Box, Button, Skeleton, Stack, Typography } from '@mui/material';
-import { useParams } from 'react-router-dom';
+import { useParams } from 'react-router';
 import { useGetBookingReceiptQuery } from '@/features/booking/bookingApi';
 import { ErrorState } from '@/components/common/PageStates';
 import { useSnackbar } from '@/components/feedback/snackbarContext';
@@ -245,7 +245,12 @@ export default function ReceiptPage({ area }: ReceiptPageProps) {
                             )}
                         </DataList>
                     ) : (
-                        <Typography variant="body2" color="text.secondary">
+                        <Typography
+                            variant="body2"
+                            sx={{
+                                color: 'text.secondary',
+                            }}
+                        >
                             No payment recorded for this booking.
                         </Typography>
                     )}

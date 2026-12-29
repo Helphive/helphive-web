@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Link, Typography } from '@mui/material';
 import { LogoMark } from '@/components/ui';
 import { demoLoginPath } from '@/features/auth/demoAccounts';
@@ -37,8 +37,8 @@ export default function ClosingCta() {
                     Your next shift, covered.
                 </Typography>
                 <Typography
-                    color="text.secondary"
                     sx={{
+                        color: 'text.secondary',
                         mt: 2,
                         mx: 'auto',
                         maxWidth: '46ch',
@@ -76,7 +76,13 @@ export default function ClosingCta() {
                         Become a provider
                     </Button>
                 </Box>
-                <Typography variant="body2" color="text.secondary" sx={{ mt: 2.5 }}>
+                <Typography
+                    variant="body2"
+                    sx={{
+                        color: 'text.secondary',
+                        mt: 2.5,
+                    }}
+                >
                     Just looking? Try the demo as a{' '}
                     <Link component={RouterLink} to={demoLoginPath('user')} sx={demo}>
                         customer

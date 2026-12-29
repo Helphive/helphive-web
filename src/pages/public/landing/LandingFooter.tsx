@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Link, Typography } from '@mui/material';
 import { ColorSchemeSwitch, Logo } from '@/components/ui';
 import { demoLoginPath } from '@/features/auth/demoAccounts';
@@ -82,7 +82,13 @@ export default function LandingFooter({
                 >
                     <Box sx={{ gridColumn: { xs: '1 / -1', md: 'auto' } }}>
                         <Logo to="/" size={34} />
-                        <Typography color="text.secondary" sx={{ mt: 2, maxWidth: '40ch' }}>
+                        <Typography
+                            sx={{
+                                color: 'text.secondary',
+                                mt: 2,
+                                maxWidth: '40ch',
+                            }}
+                        >
                             Hospitality staffing for room attendants, public area attendants, and
                             linen porters. Built for teams that need clarity from request to
                             completion.

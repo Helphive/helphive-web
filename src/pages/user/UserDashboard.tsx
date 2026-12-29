@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { Box, Tab, Tabs } from '@mui/material';
 import { PageHeader } from '@/components/ui';
 import TabLabel from '@/components/common/TabLabel';

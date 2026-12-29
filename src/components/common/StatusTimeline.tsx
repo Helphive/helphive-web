@@ -103,13 +103,20 @@ export default function StatusTimeline({ booking }: { booking: Booking }) {
                         <Box sx={{ pb: last ? 0 : 2, minWidth: 0, mt: '-1px' }}>
                             <Typography
                                 variant="body2"
-                                fontWeight={step.state === 'pending' ? 500 : 700}
                                 color={step.state === 'pending' ? 'text.secondary' : 'text.primary'}
+                                sx={{
+                                    fontWeight: step.state === 'pending' ? 500 : 700,
+                                }}
                             >
                                 {step.label}
                             </Typography>
                             {step.date && (
-                                <Typography variant="caption" color="text.secondary">
+                                <Typography
+                                    variant="caption"
+                                    sx={{
+                                        color: 'text.secondary',
+                                    }}
+                                >
                                     {formatDateTime(step.date)}
                                 </Typography>
                             )}

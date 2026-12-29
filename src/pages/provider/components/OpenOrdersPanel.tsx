@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Button, Link } from '@mui/material';
 import type { Booking } from '@/types';
 import { getErrorMessage } from '@/utils/format';

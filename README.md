@@ -5,7 +5,7 @@ TypeScript and MUI; it talks to the HelpHive API at `https://api.helphive.himaiz
 
 ## Run it
 
-Node version: see `.nvmrc` (20).
+Node version: see `.nvmrc` (26.15.1).
 
 ```bash
 npm install
@@ -43,14 +43,14 @@ This site's part, checked against the live setup on 2026-11-22:
 - **CI:** none in this repo. Run `npm run build` and `npm run lint` before pushing.
 - **CD:** Cloudflare Workers Builds deploys every push to `main`:
 
-    | Setting         | Value                                                                                                                                                                                                     |
-    | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | Branch          | `main` (preview builds off)                                                                                                                                                                               |
-    | Root directory  | `/`                                                                                                                                                                                                       |
-    | Watch paths     | `*` (every change)                                                                                                                                                                                        |
-    | Build command   | `npm run build`                                                                                                                                                                                           |
-    | Deploy command  | `npx wrangler deploy`                                                                                                                                                                                     |
-    | Build variables | `NODE_VERSION` (20), `SWC_NATIVE_BINDING_CACHE_SKIP_SECURITY_CHECK` (1), `VITE_API_URL`, `VITE_GCLOUD_BUCKET_USERS`, `VITE_GOOGLE_MAPS_API_KEY`, `VITE_RECAPTCHA_SITE_KEY`, `VITE_STRIPE_PUBLISHABLE_KEY` |
+    | Setting         | Value                                                                                                                                                                                                          |
+    | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | Branch          | `main` (preview builds off)                                                                                                                                                                                    |
+    | Root directory  | `/`                                                                                                                                                                                                            |
+    | Watch paths     | `*` (every change)                                                                                                                                                                                             |
+    | Build command   | `npm run build`                                                                                                                                                                                                |
+    | Deploy command  | `npx wrangler deploy`                                                                                                                                                                                          |
+    | Build variables | `NODE_VERSION` (26.15.1), `SWC_NATIVE_BINDING_CACHE_SKIP_SECURITY_CHECK` (1), `VITE_API_URL`, `VITE_GCLOUD_BUCKET_USERS`, `VITE_GOOGLE_MAPS_API_KEY`, `VITE_RECAPTCHA_SITE_KEY`, `VITE_STRIPE_PUBLISHABLE_KEY` |
 
     The production values live only as build variables on the Worker (Settings > Builds); a new `VITE_` variable has
     to be added there too, or the build ships without it. `SWC_NATIVE_BINDING_CACHE_SKIP_SECURITY_CHECK=1` lets

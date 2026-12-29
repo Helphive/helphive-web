@@ -67,7 +67,7 @@ export function useActiveSection(ids: readonly string[]) {
  * reduced motion, so content is visible whenever the animation cannot run. Children get a stagger
  * from `data-reveal-index`.
  */
-export function useReveal(root: RefObject<HTMLElement>) {
+export function useReveal(root: RefObject<HTMLElement | null>) {
     useEffect(() => {
         const el = root.current;
         if (!el || prefersReducedMotion() || !('IntersectionObserver' in window)) return;

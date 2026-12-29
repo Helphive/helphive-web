@@ -1,4 +1,4 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Box, Button, Link, Stack, Typography } from '@mui/material';
 import { demoLoginPath } from '@/features/auth/demoAccounts';
 import { HoneycombBackdrop } from './Backdrops';
@@ -62,8 +62,8 @@ export default function Hero() {
                             Book reliable hospitality help in minutes.
                         </Typography>
                         <Typography
-                            color="text.secondary"
                             sx={{
+                                color: 'text.secondary',
                                 mt: 2.5,
                                 maxWidth: '46ch',
                                 fontSize: { xs: font.size.lg, sm: font.size.xl },
@@ -92,7 +92,13 @@ export default function Hero() {
                                 Become a provider
                             </Button>
                         </Stack>
-                        <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
+                        <Typography
+                            variant="body2"
+                            sx={{
+                                color: 'text.secondary',
+                                mt: 2,
+                            }}
+                        >
                             Just looking? Try the demo as a{' '}
                             <Link
                                 component={RouterLink}

@@ -1,5 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import {
     Alert,
     Box,
@@ -572,7 +572,12 @@ export default function BookingFlow() {
                                     </Typography>
                                 </>
                             ) : (
-                                <Typography variant="body2" color="text.secondary">
+                                <Typography
+                                    variant="body2"
+                                    sx={{
+                                        color: 'text.secondary',
+                                    }}
+                                >
                                     Choose a date and start time to see the shift on the timeline.
                                 </Typography>
                             )}

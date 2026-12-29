@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Box, Button, Stack, Typography } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { font } from '@/theme/tokens';
 import { BackIcon } from '@/components/ui/icons';
 
@@ -61,7 +61,13 @@ export default function PageHeader({
                         {badge}
                     </Stack>
                     {subtitle && (
-                        <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+                        <Typography
+                            variant="body2"
+                            sx={{
+                                color: 'text.secondary',
+                                mt: 0.5,
+                            }}
+                        >
                             {subtitle}
                         </Typography>
                     )}

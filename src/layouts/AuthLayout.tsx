@@ -1,5 +1,5 @@
 import { Suspense } from 'react';
-import { Outlet, Navigate, useLocation } from 'react-router-dom';
+import { Outlet, Navigate, useLocation } from 'react-router';
 import { Box, Stack, Typography } from '@mui/material';
 import { useAppSelector } from '@/store/hooks';
 import { selectIsAuthenticated } from '@/features/auth/authSlice';
@@ -43,7 +43,12 @@ function BrandPanel() {
                 >
                     Hospitality shifts, booked to the hour.
                 </Typography>
-                <Typography color="text.secondary" sx={{ mt: 2 }}>
+                <Typography
+                    sx={{
+                        color: 'text.secondary',
+                        mt: 2,
+                    }}
+                >
                     Hotels and venues book room attendants, public area attendants and linen
                     porters. Providers pick up the shifts that fit their day.
                 </Typography>
@@ -74,8 +79,6 @@ function BrandPanel() {
                 component="img"
                 src="/images/app/phone-book-service.webp"
                 alt="HelpHive app, Book a service screen: choose the service, the shift and the address, with the total shown before you pay."
-                width={608}
-                height={1249}
                 decoding="async"
                 sx={{
                     display: { xs: 'none', lg: 'block' },

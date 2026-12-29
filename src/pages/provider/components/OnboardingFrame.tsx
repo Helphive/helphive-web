@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Box, Button } from '@mui/material';
 import { useAppDispatch } from '@/store/hooks';
 import { logout } from '@/features/auth/authSlice';

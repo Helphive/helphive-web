@@ -2,7 +2,7 @@
 // booking with this person in one fixed-height row that never scrolls sideways, and an "All bookings (N)" timeline
 // (a popover on desktop, a bottom sheet on phones). Ordering rules: ./bookingEvents.ts.
 import { useId, useMemo, useRef, useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import dayjs from 'dayjs';
 import {
     Box,
@@ -411,13 +411,15 @@ export default function BookingsHeader({
                             open={open}
                             onClose={close}
                             aria-labelledby={titleId}
-                            PaperProps={{
-                                sx: {
-                                    maxHeight: '85dvh',
-                                    borderTopLeftRadius: radius.lg,
-                                    borderTopRightRadius: radius.lg,
-                                    display: 'flex',
-                                    flexDirection: 'column',
+                            slotProps={{
+                                paper: {
+                                    sx: {
+                                        maxHeight: '85dvh',
+                                        borderTopLeftRadius: radius.lg,
+                                        borderTopRightRadius: radius.lg,
+                                        display: 'flex',
+                                        flexDirection: 'column',
+                                    },
                                 },
                             }}
                         >

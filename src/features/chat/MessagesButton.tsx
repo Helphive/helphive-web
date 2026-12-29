@@ -1,5 +1,5 @@
 // Top-bar Messages button with the unread badge, for phone layouts where the navigation has no room.
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Badge, IconButton, type SxProps, type Theme } from '@mui/material';
 import { ChatIcon } from '@/components/ui/icons';
 

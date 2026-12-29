@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import {
     Badge,
     Box,
@@ -119,7 +119,13 @@ export default function NotificationBell({ area }: { area: UserArea }) {
                     </Box>
                 ) : isError ? (
                     <Box sx={{ p: 3, textAlign: 'center' }} role="alert">
-                        <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
+                        <Typography
+                            variant="body2"
+                            sx={{
+                                color: 'text.secondary',
+                                mb: 1.5,
+                            }}
+                        >
                             Could not load notifications.
                         </Typography>
                         <Button size="small" variant="outlined" onClick={() => refetch()}>
@@ -143,7 +149,12 @@ export default function NotificationBell({ area }: { area: UserArea }) {
                     <Box sx={{ px: 3, py: 4, textAlign: 'center' }}>
                         <NotificationsIcon sx={{ fontSize: 28, color: color.ink300, mb: 1 }} />
                         <Typography variant="subtitle2">You are all caught up</Typography>
-                        <Typography variant="body2" color="text.secondary">
+                        <Typography
+                            variant="body2"
+                            sx={{
+                                color: 'text.secondary',
+                            }}
+                        >
                             Booking and payment updates will appear here.
                         </Typography>
                     </Box>

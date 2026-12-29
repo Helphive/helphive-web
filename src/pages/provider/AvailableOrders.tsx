@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 import { Button, CircularProgress } from '@mui/material';
 import { useGetAvailableBookingsQuery } from '@/features/provider/providerApi';
 import { EmptyState, ErrorState, ListSkeleton, PageHeader, Panel } from '@/components/ui';

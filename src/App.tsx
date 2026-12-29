@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { Routes, Route, Navigate, useLocation, useParams } from 'react-router-dom';
+import { Routes, Route, Navigate, useLocation, useParams } from 'react-router';
 import { ThemeProvider } from '@/theme/ThemeContext';
 import { AppSkeleton, ErrorBoundary } from '@/components/ui';
 import SnackbarProvider from '@/components/feedback/SnackbarProvider';
